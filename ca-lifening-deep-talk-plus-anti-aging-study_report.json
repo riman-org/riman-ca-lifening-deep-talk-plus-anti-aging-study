@@ -858,5 +858,9 @@
       ],
       "conclusion": "Cette étude empirique confirme que LIFENING Deep Talk Plus possède une forte compatibilité fonctionnelle avec les microclimats canadiens, notamment en ce qui concerne la protection contre les brûlures dues au vent basée sur le Dioxyde de Zinc. Cependant, le succès commercial est actuellement entravé par une faible confiance dans les prix et une incertitude sur l'efficacité parmi les démographies plus larges. Les virages stratégiques vers des incitations agressives de réapprovisionnement automatique et des messages validés dermatologiquement sont essentiels pour convertir les utilisateurs d'essai satisfaits en clients fidèles de rituels complets, améliorant ainsi la trajectoire actuelle négative du NPS."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
